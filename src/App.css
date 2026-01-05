@@ -1,0 +1,89 @@
+:root {
+  --border-color: rgba(255, 255, 255, 0.5);
+  --bg-color: hsl(0, 0%, 7%);
+  --bg-btn-color: hsl(0, 0%, 10%);
+  --text-color: hsl(0, 0%, 85%);
+  --footer-color: rgba(255, 255, 255, 0.3);
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  font-family: sans-serif;
+}
+
+.app {
+  width: 100%;
+  height: 100dvh;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.backBtn {
+  z-index: 2;
+  position: absolute;
+  top: 0.2rem;
+  left: 2rem;
+  transition: all 0.3s ease;
+}
+
+.backBtn:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+  color: #a855f7;
+} 
+
+.backBtn:active {
+  transform: scale(0.9);
+}
+
+.arrow {
+  font-size: 1.2rem;
+  line-height: 1;
+  font-weight: bold;
+}
+
+.app-footer {
+  position: absolute;
+  bottom: 1%;
+  right: 3%;
+  font-size: 0.7rem;
+  color: var(--footer-color);
+}
+
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Para Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+  appearance: textfield;  
+}
+
+@media (max-width: 600px) {
+    .app-footer {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      bottom: 4px;
+    }
+
+    .backBtn {
+        top: 0;
+        left: 2rem;
+    } 
+
+    .arrow {
+      font-size: 1.1rem;
+    }
+}
