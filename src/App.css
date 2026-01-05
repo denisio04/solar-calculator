@@ -76,6 +76,8 @@ input[type=number] {
       display: flex;
       justify-content: center;
       bottom: 4px;
+      right: 0; 
+      left: 0;
     }
 
     .backBtn {
