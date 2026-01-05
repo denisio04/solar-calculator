@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Disallow: /node_modules/
+
+# Sitemap
+Sitemap: https://calculadora-solar.com/sitemap.xml
+
+# Evitar indexar ciertos recursos
+Disallow: /*.json$
+Disallow: /*.jsx$
+Disallow: /*.js$
+Disallow: /*.css$
+
+# Slowdown for heavy crawlers
+Crawl-delay: 1
