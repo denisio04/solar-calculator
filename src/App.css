@@ -17,6 +17,7 @@ html, body {
   width: 100%;
   overflow: hidden;
   font-family: sans-serif;
+  background-color: var(--bg-color);
 }
 
 .app {
@@ -24,11 +25,25 @@ html, body {
   height: 100dvh;
   background-color: var(--bg-color);
   color: var(--text-color);
+  display: flex;
+  flex-direction: column; 
+  position: relative;
+}
+
+main {
+  flex-grow: 1;
+  position: relative;
+  overflow: hidden; 
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .backBtn {
-  z-index: 2;
+  z-index: 10;
   position: absolute;
+  cursor: pointer;
   top: 0.2rem;
   left: 2rem;
   transition: all 0.3s ease;
@@ -86,6 +101,6 @@ input[type=number] {
     } 
 
     .arrow {
-      font-size: 1.1rem;
+      font-size: 1rem;
     }
 }

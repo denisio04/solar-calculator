@@ -35,7 +35,7 @@ export const calculateSolarSystem = (dailyConsumption, config, hasAppliances) =>
     let suggestedInverter = 0;
     
     if (!hasAppliances) {
-        suggestedInverter = (dailyConsumption / 5) * 1.20; 
+        suggestedInverter = (dailyConsumption / 4) * 1.20; 
     } else {
         const totalInstantPower = hasAppliances.reduce((t, i) => t + i.watts, 0);
         suggestedInverter = totalInstantPower * 1.20;

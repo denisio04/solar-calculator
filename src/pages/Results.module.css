@@ -175,16 +175,42 @@ li:active {
     transform: scale(0.9);
 }
 
-@media (max-width: 600px) {
-    .lista {
+@media (max-width: 768px) {
+    .results {
+        overflow-y: auto;
+        padding-bottom: 2rem;
+        justify-content: flex-start;
+    }
+
+    .results h3 {
+        font-size: 2rem;
         margin-top: 1rem;
+    }
+
+    .listContainer {
+        gap: 1rem;
+        height: auto; 
+        margin-bottom: 2rem;
+    }
+
+    .listContainer h4 { font-size: 1.6rem;}
+
+    .lista {
         flex-direction: column;
         height: auto;
         gap: 1rem;
+        padding-bottom: 1rem;
     }
+
     li {
-        width: 80%;
+        width: 90%; 
         height: auto;
-        padding: 1rem 0;
+        padding: 1.5rem; 
+        margin: 0 auto; 
+    }
+
+    .textField {
+        height: auto;
+        margin-bottom: 2rem;
     }
 }

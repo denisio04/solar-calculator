@@ -58,7 +58,7 @@ function ConfigForm() {
 
         if (!systemConfig.hsp || systemConfig.hsp === "") {
             newErrors.hsp = t.systemConfig.errors.hspRequired;
-        } else if (parseFloat(systemConfig.hsp) > 12) {
+        } else if (parseFloat(systemConfig.hsp) > 24) {
             newErrors.hsp = t.systemConfig.errors.hspLimit;
         }
 

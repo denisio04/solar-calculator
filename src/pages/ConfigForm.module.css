@@ -105,63 +105,48 @@
     transform: scale(0.95);
 }
 
-/* Animaciones */
-@keyframes shake {
-    0% { transform: translateX(0); }
-    25% { transform: translateX(-5px); }
-    50% { transform: translateX(5px); }
-    75% { transform: translateX(-5px); }
-    100% { transform: translateX(0); }
-}
-
-@keyframes fadeIn {
-    from { opacity: 0; transform: translateX(-10px); }
-    to { opacity: 1; transform: translateX(0); }
-}
-
-/* Responsive para móviles */
 @media (max-width: 768px) {
+    .systemConfig {
+        overflow-y: auto; 
+        display: block;
+    }
+
+    .systemConfig h3 {
+        font-size: 1.8rem;
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .form {
+        gap: 1rem;
+        height: auto; 
+        max-height: none; 
+        overflow: visible; 
+        margin-bottom: 2rem;
+    }
+
     .inputGroup {
         grid-template-columns: 1fr; 
         gap: 0.5rem;
     }
+
     .inputGroup label {
-        text-align: left;
-        font-size: 1.2rem;
+        font-size: 1.1rem;
     }
-    .errorMsg {
-        position: absolute;
-        right: 0rem;
-        top: 2rem;
-        background-color: var(--bg-color); 
-        padding: 0.1rem 0.3rem;
-        border-radius: 3px;
-    }
-    .systemConfig h3 {
-        font-size: 2rem;
-        margin-top: 1rem;
-        margin-bottom: 1.5rem;
-        padding: 0;
-    }
-    .form {
-        padding: 1rem;
-        height: 80vh;
-        gap: 1.5rem;
-        margin-bottom: 4rem;
-    }
-    .btnNext {
-        right: 0.5rem;
-        bottom: 0.5rem;
-        width: auto;
-        height: 3rem; 
-        padding: 10px;
-        border-radius: 10px;
-        font-size: 0.8rem;
-    }
-    .inputWrapper{
-        justify-content: right;
-    }
+
     .inputWrapper input {
-        width: 60%;
+        width: 70%;
+    }
+
+    .btnNext {
+        position: relative; 
+        bottom: auto;
+        right: auto;
+        float: right; 
+        margin-right: 1rem;
+        margin-bottom: 1rem;
+        width: auto;
+        height: 3rem;
+        font-size: 0.9rem;
     }
 }

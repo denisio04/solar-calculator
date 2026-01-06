@@ -6,7 +6,7 @@ import { useNavigate } from "react-router-dom";
 
 function Results() {
     const navigate = useNavigate();
-    const { t, bills, appliances, systemConfig, resetConsumptionData } = useContext(SolarContext);
+    const { t, bills, appliances, systemConfig } = useContext(SolarContext);
     const [detailView, setDetailView] = useState(null);
 
     const results = useMemo(() => {
@@ -41,11 +41,6 @@ function Results() {
         setDetailView(message);
     };
 
-    const handleSelection = (path) => {
-        resetConsumptionData();
-        navigate(path);
-    }
-
     return(
         <div className={styles.results}>
             
@@ -77,14 +72,7 @@ function Results() {
                     {detailView ? (
                         <div className={styles.detailView}>
                             <p>{detailView}</p>
-                            {isFromBill && detailView.includes(t.results.details.inverter) && (
-                                <button 
-                                    className={styles.btnMethodChange}
-                                    onClick={() => handleSelection('/appliance')}
-                                >
-                                    {t.results.goToAppliance}
-                                </button>
-                            )}
+                            
                         </div>
                     ) : (
                         <p style={{opacity: 0.5}}>{t.results.clickSeeDetails}</p>
